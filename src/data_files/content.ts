@@ -79,9 +79,9 @@ export const services = [
     long: 'Máy được kiểm tra số trang đã in, tình trạng trống, trục sấy, bánh xe kéo giấy; vệ sinh đường giấy và in thử nhiều trang trước khi bán. Anh chị xem máy và in thử trực tiếp tại cửa hàng.',
     points: [
       'Kiểm tra số trang đã in, trống, cụm sấy',
-      'Vệ sinh, thay linh kiện hao mòn nếu cần',
+      'Vệ sinh máy sạch sẽ trước khi giao',
       'In thử tại cửa hàng trước khi giao',
-      'Cài driver và hướng dẫn sử dụng',
+      'Có phiếu bảo hành theo từng máy',
     ],
     svg: 'dashboard',
     images: [{ src: mayInQuay, alt: 'Máy in laser màu đa năng đặt trên kệ' }],

@@ -9,7 +9,7 @@
 - **Chủ đề:** sửa máy in, bán máy in cũ, thu mua máy in cũ
 - **Khu vực:** Quận 12 (trọng tâm), Hóc Môn, Gò Vấp
 - **Hotline/Zalo:** 0931 867 301
-- **Địa chỉ:** Đường Tô Ký, Quận 12 — **TODO số nhà**
+- **Địa chỉ:** 200/8 Tô Ký, P. Đông Hưng Thuận, Quận 12 (điền 01/12/2026). Giờ: T2–T6 8:00–17:00
 - **Giờ làm việc / Google Maps / YouTube / TikTok / Facebook:** TODO
 - **Màu:** theo ScrewFast — vàng #FACC15 (nhấn) + xám đậm neutral; chữ trên nền vàng dùng màu tối
 - **Chủ quản:** HT Group

@@ -6,26 +6,62 @@ import CardProduct from '@components/ui/cards/CardProduct.astro';
 import CardRelated from '@components/ui/cards/CardRelated.astro';
 import CTASection from '@components/sections/misc/CTASection.astro';
 import Icon from '@components/ui/icons/Icon.astro';
+import FAQ from '@components/sections/misc/FAQ.astro';
 import { services } from '@data/content';
-import { site } from '@data/site';
+import { site, fullAddress } from '@data/site';
 import { getPosts, getProducts } from '@utils/content';
 
 const products = await getProducts();
 const posts = (await getPosts('may-in-cu')).slice(0, 3);
 const crumbs = [{ name: 'Máy in cũ', path: '/may-in-cu/' }];
+
+const muaThe = [
+  { title: 'Báo nhu cầu', text: 'Gọi hoặc nhắn Zalo: in trắng đen hay màu, mỗi ngày in khoảng bao nhiêu trang, có cần scan hay in qua mạng.' },
+  { title: 'Nhận báo giá máy đang có', text: 'Cửa hàng báo model còn hàng, tình trạng và giá từng máy. Hàng thay đổi theo đợt nên báo theo máy thực tế.' },
+  { title: 'Đến xem và in thử', text: `Xem máy tại ${fullAddress}. In thử ngay tại cửa hàng, ưng mới lấy.` },
+];
+
+const faq = {
+  subTitle: 'Những câu khách hay hỏi trước khi mua máy in cũ.',
+  faqs: [
+    {
+      question: 'Giá máy in cũ bao nhiêu?',
+      answer:
+        'Máy in laser trắng đen cũ từ 1.500.000đ, máy đa năng in – scan – photo từ 1.500.000đ, máy in màu cũ từ 1.600.000đ, máy văn phòng in 2 mặt từ 2.000.000đ. Giá từng máy tùy model, số trang đã in và tình trạng; xem bảng giá tham khảo trong từng dòng máy.',
+    },
+    {
+      question: 'Máy in cũ mua ở đây có bảo hành không?',
+      answer: 'Có. Thời gian bảo hành ghi trên phiếu theo từng máy, anh chị hỏi trực tiếp khi xem máy.',
+    },
+    {
+      question: 'Có được in thử trước khi mua không?',
+      answer: 'Có. Máy được in thử tại cửa hàng trước khi giao, anh chị xem bản in rồi mới quyết định.',
+    },
+    {
+      question: 'Đang có máy cũ, đổi sang máy khác được không?',
+      answer:
+        'Được. Cửa hàng có thu mua máy in cũ: mang máy đến định giá, phần chênh lệch tính vào máy anh chị chọn.',
+    },
+    {
+      question: 'Xem máy ở đâu, giờ nào?',
+      answer: `Tại ${fullAddress}. Giờ làm việc: ${site.hours.text}. Nên gọi trước để cửa hàng chuẩn bị máy.`,
+    },
+  ],
+};
 ---
 
 <MainLayout
-  title="Máy in cũ giá tốt tại Tô Ký, Quận 12"
-  description="Bán máy in cũ HP, Canon, Brother, Epson đã kiểm tra, vệ sinh và in thử trước khi giao. Xem máy trực tiếp tại chi nhánh Tô Ký, Quận 12."
+  title="Bán máy in cũ HP, Canon, Brother tại Tô Ký, Quận 12"
+  description="Bán máy in cũ HP, Canon, Brother, Epson đã kiểm tra, vệ sinh và in thử trước khi giao. Có phiếu bảo hành. Xem máy tại 200/8 Tô Ký, Quận 12."
   breadcrumbs={crumbs}
+  faqs={faq.faqs}
 >
   <Breadcrumb items={crumbs} />
   <div class="mx-auto max-w-[85rem] px-4 py-10 sm:px-6 lg:px-8 lg:py-14 2xl:max-w-full">
     <div class="mb-8 flex flex-col gap-6 md:mb-12 md:flex-row md:items-center md:justify-between">
       <div class="max-w-2xl">
         <h1 class="text-3xl font-bold tracking-tight text-balance text-neutral-800 md:text-5xl md:leading-tight dark:text-neutral-200">
-          Máy in cũ tại Tô Ký, Quận 12
+          Bán máy in cũ tại Tô Ký, Quận 12
         </h1>
         <p class="mt-3 text-pretty text-neutral-600 dark:text-neutral-400">
           {services[1].summary} Hàng thay đổi theo đợt — gọi trước để hỏi máy đang có.
@@ -60,6 +96,23 @@ const crumbs = [{ name: 'Máy in cũ', path: '/may-in-cu/' }];
       </ul>
     </div>
   </section>
+
+  <section class="mx-auto max-w-[85rem] px-4 py-10 sm:px-6 lg:px-8 lg:py-14 2xl:max-w-full">
+    <h2 class="mb-8 text-2xl font-bold text-neutral-800 md:text-4xl md:leading-tight dark:text-neutral-200">
+      Mua máy in cũ ở đây thế nào
+    </h2>
+    <ol class="grid gap-6 md:grid-cols-3">
+      {muaThe.map((b, i) => (
+        <li class="rounded-xl border border-neutral-200 p-6 dark:border-neutral-700">
+          <p class="text-sm font-bold text-orange-500">Bước {i + 1}</p>
+          <h3 class="mt-1 text-lg font-bold text-neutral-800 dark:text-neutral-200">{b.title}</h3>
+          <p class="mt-2 text-pretty text-neutral-600 dark:text-neutral-400">{b.text}</p>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <FAQ title="Hỏi đáp<br />mua máy in cũ" faqs={faq} />
 
   {posts.length > 0 && (
     <section class="mx-auto max-w-[85rem] px-4 py-10 sm:px-6 lg:px-8 lg:py-14 2xl:max-w-full">

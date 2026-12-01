@@ -13,11 +13,12 @@ interface Props {
 const { product } = Astro.props;
 const { copy: t } = Astro.locals;
 const d = product.data;
+const dong = (n: number) => n.toLocaleString('vi-VN') + 'đ';
 const tabs = [
   { id: 'tabs-with-card-item-1', dataTab: '#tabs-with-card-1', title: 'Phù hợp với ai' },
   { id: 'tabs-with-card-item-2', dataTab: '#tabs-with-card-2', title: 'Kiểm tra trước khi bán' },
   ...(d.models.length
-    ? [{ id: 'tabs-with-card-item-3', dataTab: '#tabs-with-card-3', title: 'Model thường có' }]
+    ? [{ id: 'tabs-with-card-item-3', dataTab: '#tabs-with-card-3', title: d.priceList.length ? 'Giá tham khảo' : 'Model thường có' }]
     : []),
 ];
 ---
@@ -34,6 +35,11 @@ const tabs = [
         {d.cardTitle}
       </h1>
       <p class="mt-2 text-lg text-neutral-600 dark:text-neutral-400">{d.description}</p>
+      {d.priceFrom && (
+        <p class="mt-4 text-2xl font-bold text-neutral-800 dark:text-neutral-200">
+          Giá từ <span class="text-orange-500">{dong(d.priceFrom)}</span>
+        </p>
+      )}
       <div class="mt-6 flex flex-wrap gap-3">
         <PrimaryCTA title={`${t.contact.call} ${site.hotline}`} url={`tel:${site.hotlineTel}`} variant="yellow" noArrow />
         <SecondaryCTA title="Hỏi máy còn hàng qua Zalo" url={site.zalo} />
@@ -85,10 +91,33 @@ const tabs = [
     {d.models.length > 0 && (
       <div id="tabs-with-card-3" class="product-tab-panel hidden" role="tabpanel">
         <div class="mx-auto max-w-[85rem] px-4 pb-10 sm:px-6 lg:px-8 lg:pb-14">
-          <p class="text-neutral-600 dark:text-neutral-400">
+          {d.priceList.length > 0 && (
+            <div class="mb-8 max-w-2xl">
+              <p class="text-neutral-600 dark:text-neutral-400">
+                Giá tham khảo theo model. Giá từng máy tùy số trang đã in và tình trạng, gọi để hỏi máy đang có.
+              </p>
+              <table class="mt-4 w-full text-left text-sm sm:text-base">
+                <thead>
+                  <tr class="border-b border-neutral-300 dark:border-neutral-600">
+                    <th class="py-2 pr-4 font-bold text-neutral-800 dark:text-neutral-200">Model</th>
+                    <th class="py-2 text-right font-bold text-neutral-800 dark:text-neutral-200">Giá tham khảo</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {d.priceList.map(r => (
+                    <tr class="border-b border-neutral-200 dark:border-neutral-700">
+                      <td class="py-2 pr-4 text-neutral-700 dark:text-neutral-300">{r.model}</td>
+                      <td class="py-2 text-right font-medium whitespace-nowrap text-neutral-800 dark:text-neutral-200">{dong(r.price)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+          <p class:list={['text-neutral-600 dark:text-neutral-400', d.priceList.length > 0 && 'hidden']}>
             Các model hay có tại cửa hàng (hàng thay đổi theo đợt — gọi để hỏi máy đang có):
           </p>
-          <ul class="mt-4 flex flex-wrap gap-2">
+          <ul class:list={['mt-4 flex flex-wrap gap-2', d.priceList.length > 0 && 'hidden']}>
             {d.models.map(m => (
               <li class="rounded-lg bg-neutral-100 px-3 py-1.5 text-sm font-medium text-neutral-700 dark:bg-white/[.05] dark:text-neutral-300">{m}</li>
             ))}

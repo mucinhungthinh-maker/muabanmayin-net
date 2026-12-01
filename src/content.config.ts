@@ -22,6 +22,9 @@ const productsCollection = defineCollection({
       suitableFor: z.array(z.object({ title: z.string(), subTitle: z.string() })),
       checks: z.array(z.object({ title: z.string(), subTitle: z.string() })),
       models: z.array(z.string()).default([]),
+      // Giá tham khảo (đồng). priceFrom = giá thấp nhất trong priceList.
+      priceFrom: z.number().optional(),
+      priceList: z.array(z.object({ model: z.string(), price: z.number() })).default([]),
     }),
 });
 

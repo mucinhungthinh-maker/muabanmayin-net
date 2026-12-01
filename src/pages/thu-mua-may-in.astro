@@ -7,7 +7,7 @@ import CardRelated from '@components/ui/cards/CardRelated.astro';
 import CTASection from '@components/sections/misc/CTASection.astro';
 import FAQ from '@components/sections/misc/FAQ.astro';
 import { images, services } from '@data/content';
-import { site } from '@data/site';
+import { site, fullAddress } from '@data/site';
 import { getPosts } from '@utils/content';
 
 const crumbs = [{ name: 'Thu mua máy in', path: '/thu-mua-may-in/' }];
@@ -46,12 +46,16 @@ const faq = {
       question: 'Thanh lý nhiều máy văn phòng thì sao?',
       answer: 'Gửi danh sách model và số lượng qua Zalo hoặc gọi hotline để hẹn xem máy và báo giá trọn lô.',
     },
+    {
+      question: 'Mang máy đến đâu để bán?',
+      answer: `Mang máy đến ${fullAddress}, giờ làm việc ${site.hours.text}. Nên gửi hình qua Zalo trước để biết giá sơ bộ.`,
+    },
   ],
 };
 ---
 
 <MainLayout
-  title="Thu mua máy in cũ, máy in hỏng Quận 12"
+  title="Thu mua máy in cũ, máy in thanh lý tại Tô Ký, Quận 12"
   description="Thu mua máy in cũ, máy in hỏng, máy thanh lý văn phòng tại Quận 12. Gửi hình qua Zalo để được báo giá sơ bộ, xem máy rồi chốt giá."
   breadcrumbs={crumbs}
   faqs={faq.faqs}

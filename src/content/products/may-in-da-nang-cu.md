@@ -21,6 +21,17 @@ checks:
   - title: "Khay nạp bản gốc (ADF)"
     subTitle: "Nạp giấy đều, không kẹt, không kéo nhiều tờ."
   - title: "Kết nối"
-    subTitle: "Scan về máy tính qua USB / mạng, cài driver cho khách."
-models: ["HP LaserJet M1132 MFP", "HP LaserJet M227", "Canon MF 3010", "Canon MF 244dw", "Brother DCP-L2520D"]
+    subTitle: "Scan thử về máy tính qua USB / mạng trước khi giao."
+models: ["HP LaserJet M1132 MFP", "HP LaserJet M130a", "HP LaserJet M130nw (Wi-Fi)", "HP LaserJet M125a", "HP Laser MFP 135w (Wi-Fi)", "HP LaserJet M1212nf", "Canon MF217w", "Brother MFC-L2701DW", "Canon MF249dw"]
+priceFrom: 1500000
+priceList:
+  - { model: "HP LaserJet M1132 MFP", price: 1500000 }
+  - { model: "HP LaserJet M130a", price: 1700000 }
+  - { model: "HP LaserJet M130nw (Wi-Fi)", price: 1900000 }
+  - { model: "HP LaserJet M125a", price: 2200000 }
+  - { model: "HP Laser MFP 135w (Wi-Fi)", price: 2200000 }
+  - { model: "HP LaserJet M1212nf", price: 2300000 }
+  - { model: "Canon MF217w", price: 2750000 }
+  - { model: "Brother MFC-L2701DW", price: 3550000 }
+  - { model: "Canon MF249dw", price: 4350000 }
 ---
