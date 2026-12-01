@@ -2,12 +2,12 @@
 // ⚠ Các câu cam kết (bảo hành, đến tận nơi, trả linh kiện cũ) cần anh xác nhận là đúng thực tế.
 import hero from '@images/hero.jpg';
 import mayInQuay from '@images/may-in-quay.jpg';
-import mayInCuaSo from '@images/may-in-cua-so.jpg';
-import mayInBan from '@images/may-in-ban.jpg';
-import mayInCan from '@images/may-in-can.jpg';
-import mayInSanGo from '@images/may-in-san-go.jpg';
-import bamNut from '@images/bam-nut.jpg';
-import suaMach from '@images/sua-mach.jpg';
+import mayInCuaSo from '@images/may-in-laser-hp-canon-cu.jpg';
+import mayInBan from '@images/epson-l3350-cu.jpg';
+import mayInCan from '@images/bao-lua-rach.jpg';
+import mayInSanGo from '@images/may-brother-thu-ve.jpg';
+import bamNut from '@images/brother-l2366dw-cu.jpg';
+import suaMach from '@images/thao-cum-say-brother.jpg';
 
 export const images = {
   hero,
@@ -66,8 +66,8 @@ export const services = [
     ],
     svg: 'tools',
     images: [
-      { src: bamNut, alt: 'Kỹ thuật viên kiểm tra bảng điều khiển máy in văn phòng' },
-      { src: suaMach, alt: 'Sửa bo mạch điện tử bằng tua vít chuyên dụng' },
+      { src: bamNut, alt: 'Máy in laser Brother HL-L2366DW khách mang đến cửa hàng' },
+      { src: suaMach, alt: 'Tháo cụm sấy máy in Brother HL-L2366DW để kiểm tra bao lụa' },
     ],
   },
   {
@@ -99,7 +99,7 @@ export const services = [
       'Định giá theo model, tình trạng, số trang đã in',
     ],
     svg: 'house',
-    images: [{ src: mayInCuaSo, alt: 'Máy in laser HP cũ đặt cạnh cửa sổ văn phòng' }],
+    images: [{ src: mayInCuaSo, alt: 'Máy in laser HP và Canon LBP 6030 cũ tại cửa hàng' }],
   },
 ] as const;
 

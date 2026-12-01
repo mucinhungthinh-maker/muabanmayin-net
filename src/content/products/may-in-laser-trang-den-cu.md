@@ -4,8 +4,8 @@ description: "Máy in laser trắng đen cũ đã kiểm tra, vệ sinh, in th�
 order: 1
 cardTitle: "Máy in laser trắng đen cũ"
 intro: "Dòng máy được hỏi nhiều nhất: in văn bản nhanh, bền, mực rẻ. Máy cũ còn tốt dùng thêm được nhiều năm nếu chọn đúng máy."
-image: "../../images/may-in-cua-so.jpg"
-imageAlt: "Máy in laser trắng đen HP cũ đặt trong văn phòng"
+image: "../../images/may-in-laser-hp-canon-cu.jpg"
+imageAlt: "Máy in laser HP và Canon LBP 6030 cũ tại cửa hàng"
 suitableFor:
   - title: "Văn phòng nhỏ, cửa hàng"
     subTitle: "In hóa đơn, hợp đồng, báo giá hằng ngày; in nhanh, ít hỏng vặt."

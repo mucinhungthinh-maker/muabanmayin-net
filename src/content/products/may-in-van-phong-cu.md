@@ -4,8 +4,8 @@ description: "Máy in laser văn phòng cũ tốc độ cao, in 2 mặt, in qua 
 order: 4
 cardTitle: "Máy in văn phòng cũ in nhiều"
 intro: "Cho văn phòng in số lượng lớn mỗi ngày, nhiều người dùng chung qua mạng. Máy dòng văn phòng bền hơn máy gia đình, chịu được in liên tục."
-image: "../../images/bam-nut.jpg"
-imageAlt: "Bảng điều khiển máy in văn phòng cỡ lớn"
+image: "../../images/brother-l2366dw-cu.jpg"
+imageAlt: "Máy in laser Brother HL-L2366DW cũ, in 2 mặt, có Wi-Fi"
 suitableFor:
   - title: "Văn phòng 5–20 người"
     subTitle: "In qua mạng LAN, nhiều máy tính dùng chung một máy in."

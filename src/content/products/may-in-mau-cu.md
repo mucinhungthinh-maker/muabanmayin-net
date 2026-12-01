@@ -4,8 +4,8 @@ description: "Máy in phun màu, máy in màu cũ đã kiểm tra đầu phun, i
 order: 3
 cardTitle: "Máy in màu & máy in phun cũ"
 intro: "In màu cho ảnh, tài liệu, nhãn sản phẩm. Máy phun cũ được kiểm tra đầu phun và in thử bảng màu trước khi giao."
-image: "../../images/may-in-ban.jpg"
-imageAlt: "Máy in phun màu Epson đang in ảnh"
+image: "../../images/epson-l3350-cu.jpg"
+imageAlt: "Máy in phun màu Epson L3350 đã qua sử dụng"
 suitableFor:
   - title: "In ảnh, tài liệu màu"
     subTitle: "Bảng biểu, hình ảnh, thiệp, nhãn — chất lượng màu tốt với chi phí đầu tư thấp."

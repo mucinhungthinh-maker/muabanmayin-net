@@ -14,6 +14,10 @@ Một máy in laser cũ còn tốt có thể dùng thêm nhiều năm, nhưng m�
 
 Hầu hết máy laser cho in **trang cấu hình (configuration page)** — giữ nút Go/Cancel vài giây hoặc vào menu Báo cáo. Trang này ghi tổng số trang đã in. Số trang càng thấp so với tuổi máy thì linh kiện càng ít hao mòn.
 
+![Trang cấu hình máy in Brother ghi tổng số trang đã in 173.866 và lịch sử lỗi kẹt giấy](../../../images/trang-cau-hinh-so-trang.jpg)
+
+Trang cấu hình ở hình trên là của một máy Brother đã in hơn 173.000 trang: trống báo hết tuổi thọ và lịch sử lỗi toàn kẹt giấy. Máy như vậy mua về phải tính thêm tiền trống.
+
 ## 2. In thử nhiều trang liên tục
 
 In ít nhất 10–20 trang liên tục, gồm cả trang chữ và trang có mảng đen lớn. Quan sát:
